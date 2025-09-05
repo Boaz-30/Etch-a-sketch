@@ -1,0 +1,57 @@
+div.grid-boxes{
+    display: grid;
+    grid-template-columns: repeat(16, 1fr);
+    grid-template-rows: repeat(16, 1fr);
+    width: 960px;
+    height: 960px;
+    border: solid black 1px;
+}
+
+div.grid-boxes div{
+    border: solid grey 1px;
+
+}
+
+
+button{
+    display:flex;
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: blue;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgb(156, 156, 0);
+}
+button:active {
+    background-color: #b2b202;
+}
+button:focus {
+    outline: none;
+    box-shadow: 0 0 5px yellow;
+}
+button.reset{
+    background-color: red;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
