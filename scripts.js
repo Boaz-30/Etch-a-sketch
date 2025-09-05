@@ -1,4 +1,4 @@
-const sketchContainer = document.getElementById("sketch-container")
+
 const resetButton = document.getElementById("reset-button")
 const newGridButton = document.getElementById("new-grid")
 
