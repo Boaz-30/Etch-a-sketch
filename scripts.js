@@ -1,7 +1,5 @@
 
 const sketchContainer = document.getElementById("sketch-container")
-
-
 const resetButton = document.getElementById("reset-button")
 const newGridButton = document.getElementById("new-grid")
 
@@ -34,12 +32,6 @@ gridBox.forEach(box =>{
     box.style.backgroundColor = randomcolour())
 });
 
-// Reset button functionality
-resetButton.addEventListener("mousedown", () =>{
-    gridBox.forEach(box =>{
-        box.style.backgroundColor = "white"
-    });
-});
 
 // New grid button functionality
 newGridButton.addEventListener("click", () =>{
@@ -71,4 +63,19 @@ const totalWidth = 960
         gridBoxes.appendChild(cell);
     }
 
+});
+
+// Reset button functionality
+resetButton.addEventListener("mousedown", () =>{
+    gridBox.forEach(box =>{
+        box.style.backgroundColor = "white"
+    });
+});
+
+// Reset button hover effect
+resetButton.addEventListener("mouseover", () =>{
+    resetButton.style.backgroundColor = "red"
+});
+resetButton.addEventListener("mouseout", () =>{
+    resetButton.style.backgroundColor = ""
 });
